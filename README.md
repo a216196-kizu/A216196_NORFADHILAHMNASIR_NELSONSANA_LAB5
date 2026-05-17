@@ -1,7 +1,7 @@
 # Lab 5: Room Database Integration (Cupcake App)
 
 ## Project Metadata
-* Course: TM2213 / TK2323 Mobile Programming 
+* Course: TM2213 Mobile Programming 
 * Institution: Universiti Kebangsaan Malaysia (UKM) 
 * Student Name: Norfadhilah Binti M. Nasir
 * Matric Number: A216196
